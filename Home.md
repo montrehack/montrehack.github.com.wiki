@@ -1,1 +1,1 @@
-* [Presenting a challenge at Montrehack](Present-at-Montrehack)
+* [[Presenting a challenge at Montrehack|Present-at-Montrehack]]
