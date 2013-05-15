@@ -1,0 +1,14 @@
+Post on montrehack@googlegroups.com with the following info:
+
+### For promo
+* Name of the challenge
+* Challenge category (Web, Binary, Crypto, Forensics, etc...)
+* A description ([here are some examples](http://montrehack.ca/archives.html))
+* Tools required
+* Your name and twitter handle (you may remain anon if desired) 
+
+### For the event
+A couple of days in advance
+* Challenge instructions 
+* How do you intend to distribute the challenges files (small and text could be our github repo)
+* How do you intend to host the challenge (if interactive)
