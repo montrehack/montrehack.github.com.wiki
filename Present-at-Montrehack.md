@@ -12,3 +12,7 @@ A couple of days in advance
 * Challenge instructions 
 * How do you intend to distribute the challenges files (small and text could be our github repo)
 * How do you intend to host the challenge (if interactive)
+
+### For after the event
+* A link to your write-up (we can host it if you want)
+* Permanent link to challenge files (small and text could be our github repo, otherwise use something that would last)
