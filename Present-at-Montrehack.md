@@ -6,6 +6,7 @@ Post on montrehack@googlegroups.com with the following info:
 * A description ([here are some examples](http://montrehack.ca/archives.html))
 * Tools required
 * Your name and twitter handle (you may remain anon if desired) 
+* Optional: an image representing the challenge (or any fancy stock hacker photo)
 
 ### For the event
 A couple of days in advance
