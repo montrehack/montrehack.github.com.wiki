@@ -1,1 +1,2 @@
 * [[Presenting a challenge at Montrehack|Present-at-Montrehack]]
+* [Upcoming and candidate challenges spreadsheet](https://docs.google.com/spreadsheet/ccc?key=0An7uu2BEYIbedExZdmpQek4teVBnZWRNTHQ0ZmJ1ekE&usp=sharing)
