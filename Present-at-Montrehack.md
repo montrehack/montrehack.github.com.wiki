@@ -1,4 +1,4 @@
-Post on montrehack@googlegroups.com with the following info:
+Post on montrehack-meta@googlegroups.com with the following info:
 
 ### For promo
 * Name of the challenge
