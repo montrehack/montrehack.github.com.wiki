@@ -5,5 +5,9 @@
 
 Online resources to train.
 
+* [OverTheWire](http://www.overthewire.org/wargames/), for beginners?
+* [Hack This Site!](http://www.hackthissite.org/)
+* [Smash The Stack](http://smashthestack.org/)
+* [RingZero Team Online CTF](http://ringzer0team.com/)
 * [Practice CTF List](http://captf.com/practice-ctf/), a big collection of online/permanent CTFs
 * [WeChall](http://www.wechall.net/), Cryptographic, Crackit, Steganography, Programming, Logic and Math/Science
