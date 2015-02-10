@@ -4,7 +4,9 @@ _This document is a draft. It is not final and the organization can change its m
 
 Montréhack est un excellent endroit pour rencontrer des étudiants et des professionnels en sécurité informatique motivés.
 
-Nous sommes intéressés à avoir des compagnies qui commanditent Montréhack en bière, en nourriture ou en prêtant une salle pour nos événements. En retour cette compagnie peut parler quelques minutes à l'audience (ex: offrir des emplois, parler de leur conférence, etc.).
+La meilleure façon de commanditer Montréhack est de [[présenter un challenge|Present-at-Montrehack]] réalisé par vos employés qui représente un problème réel vécu par votre entreprise. C'est une excellente façon de participer à la communauté et d'avoir de la visibilité.
+
+Nous sommes aussi intéressés à avoir des compagnies qui commanditent Montréhack en bière, en nourriture ou en prêtant une salle pour nos événements. En retour cette compagnie peut parler quelques minutes à l'audience (ex: offrir des emplois, parler de leur conférence, etc.).
 
 Certaines lignes directrices:
 * 1 à 2 minutes maximum
