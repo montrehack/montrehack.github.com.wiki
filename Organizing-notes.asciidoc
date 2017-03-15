@@ -1,4 +1,26 @@
+== Promotion checklist
+
+Before
+
+- [ ] Facebook event
+- [ ] Update Calendar (ask Olivier)
+- [ ] Announce on mailing list
+- [ ] Announce on twitter
+
+A few days before
+
+- [ ] Reminder on twitter
+- [ ] Reminder on facebook
+
+On the day
+
+- [ ] Reminder on twitter
+- [ ] Reminder on facebook
+- [ ] Reminder on the mailing list (just a reply to bump the thread is enough)
+
 == Venues
+
+This information is out-dated...
 
 === Notman
 
