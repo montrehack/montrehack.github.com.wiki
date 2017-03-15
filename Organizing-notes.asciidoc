@@ -6,6 +6,8 @@ Before
 - [ ] Update Calendar (ask Olivier)
 - [ ] Announce on mailing list
 - [ ] Announce on twitter
+- [ ] Announce on slack
+
 
 A few days before
 
@@ -17,6 +19,8 @@ On the day
 - [ ] Reminder on twitter
 - [ ] Reminder on facebook
 - [ ] Reminder on the mailing list (just a reply to bump the thread is enough)
+- [ ] Reminder on slack
+
 
 == Venues
 
