@@ -4,7 +4,7 @@ Post on montrehack-meta@googlegroups.com with the following info:
 * Name of the challenge
 * Challenge category (Web, Binary, Crypto, Forensics, etc...)
 * A description ([here are some examples](http://montrehack.ca/archives.html))
-* Tools required
+* Tools and Experience required / expected
 * Your name and twitter handle (you may remain anon if desired) 
 * Optional: an image representing the challenge (or any fancy stock hacker photo)
 
